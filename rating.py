@@ -13,8 +13,8 @@ def bo3(p1, p2, p1won, p2won, scale = 800, no_show = None, penalty = -50, compen
 
     else:
         # point limit for each win
-        max_a = 62 if p1["matches"] < 20 else 42
-        max_b = 62 if p2["matches"] < 20 else 42
+        max_a = 62 if p1["matches"] < 20 else 32
+        max_b = 62 if p2["matches"] < 20 else 32
 
         # prediction
         predict_a = 1 / (1 + 10 ** ((p2["rating"] - p1["rating"]) / scale))

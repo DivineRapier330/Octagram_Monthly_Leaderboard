@@ -1,13 +1,13 @@
 {
   "Kaiba": {
     "name": "Kaiba",
-    "rating": 1200,
-    "matches": 25
+    "rating": 1179,
+    "matches": 30
   },
   "Yugi": {
     "name": "Yugi",
-    "rating": 1000,
-    "matches": 30
+    "rating": 1020,
+    "matches": 35
   },
   "Joey": {
     "name": "Joey",
