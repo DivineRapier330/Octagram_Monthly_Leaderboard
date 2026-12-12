@@ -3,7 +3,7 @@ import os
 import tkinter as tk
 from tkinter import ttk, messagebox
 from datetime import datetime
-from leaderboard_web.rating import bo3
+from rating import bo3
 
 # Always finds players.json in the exact same folder as main.py
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
