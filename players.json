@@ -1,17 +1,156 @@
 {
-  "Kaiba": {
-    "name": "Kaiba",
-    "rating": 1179,
-    "matches": 30
-  },
-  "Yugi": {
-    "name": "Yugi",
-    "rating": 1020,
-    "matches": 35
-  },
-  "Joey": {
-    "name": "Joey",
+  "Rinkove": {
+    "name": "Rinkove",
     "rating": 1000,
-    "matches": 5
+    "matches": 0
+  },
+  "Kinpak": {
+    "name": "Kinpak",
+    "rating": 1000,
+    "matches": 0
+  },
+  "Plasma": {
+    "name": "Plasma",
+    "rating": 1000,
+    "matches": 0
+  },
+    "arji": {
+    "name": "arji",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Gear": {
+    "name": "Gear",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Decs": {
+    "name": "Decs",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Dritx": {
+    "name": "Dritx",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Aijing": {
+    "name": "Aijing",
+    "rating": 1000,
+    "matches": 0
+  },
+    "JerrymyBeans": {
+    "name": "JerrymyBeans",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Jecoy20": {
+    "name": "Jecoy20",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Xypher": {
+    "name": "Xypher",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Kazuya": {
+    "name": "Kazuya",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Kimosabe": {
+    "name": "Kimosabe",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Mio": {
+    "name": "Mio",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Wyveel": {
+    "name": "Wyveel",
+    "rating": 1000,
+    "matches": 0
+  },
+    "wuli": {
+    "name": "wuli",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Tol": {
+    "name": "Tol",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Josh": {
+    "name": "Josh",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Hakaishin": {
+    "name": "Hakaishin",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Enrico": {
+    "name": "Enrico",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Sirknight": {
+    "name": "Sirknight",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Emelia-san": {
+    "name": "Emelia-san",
+    "rating": 1000,
+    "matches": 0
+  },
+    "you win": {
+    "name": "you win",
+    "matches": 0
+  },
+    "lostmark": {
+    "name": "lostmark",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Mjparzival": {
+    "name": "Mjparzival",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Eqlbrium": {
+    "name": "Eqlbrium",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Ayhel": {
+    "name": "Ayhel",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Ria Gura": {
+    "name": "Ria Gura",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Coffee": {
+    "name": "Coffee",
+    "rating": 1000,
+    "matches": 0
+  },
+    "DivineRapier": {
+    "name": "DivineRapier",
+    "rating": 1000,
+    "matches": 0
+  },
+    "Keyaruga": {
+    "name": "Keyaruga",
+    "rating": 1000,
+    "matches": 0
   }
 }

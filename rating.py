@@ -1,6 +1,6 @@
 import math
 
-def bo3(p1, p2, p1won, p2won, scale = 800, no_show = None, penalty = -50, compensation = 10):
+def bo3(p1, p2, p1won, p2won, scale = 300, no_show = None, penalty = -50, compensation = 10):
     # check if someone disconnected
 
     if no_show == "p1":
