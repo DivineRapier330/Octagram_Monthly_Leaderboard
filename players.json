@@ -111,6 +111,7 @@
   },
     "you win": {
     "name": "you win",
+    "rating": 1000,
     "matches": 0
   },
     "lostmark": {
