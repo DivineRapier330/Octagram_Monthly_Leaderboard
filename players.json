@@ -21,8 +21,8 @@
   },
   "Gear": {
     "name": "Gear",
-    "rating": 969,
-    "matches": 1
+    "rating": 945,
+    "matches": 2
   },
   "Decs": {
     "name": "Decs",
@@ -41,18 +41,18 @@
   },
   "JerrymyBeans": {
     "name": "JerrymyBeans",
-    "rating": 1031,
-    "matches": 1
+    "rating": 1054,
+    "matches": 2
   },
   "Jecoy20": {
     "name": "Jecoy20",
-    "rating": 1000,
-    "matches": 0
+    "rating": 969,
+    "matches": 1
   },
   "Xypher": {
     "name": "Xypher",
-    "rating": 969,
-    "matches": 1
+    "rating": 1000,
+    "matches": 2
   },
   "Kazuya": {
     "name": "Kazuya",
@@ -86,8 +86,8 @@
   },
   "Josh": {
     "name": "Josh",
-    "rating": 1000,
-    "matches": 0
+    "rating": 1031,
+    "matches": 1
   },
   "Hakaishin": {
     "name": "Hakaishin",
@@ -111,8 +111,8 @@
   },
   "you win": {
     "name": "you win",
-    "rating": 969,
-    "matches": 1
+    "rating": 938,
+    "matches": 2
   },
   "lostmark": {
     "name": "lostmark",
