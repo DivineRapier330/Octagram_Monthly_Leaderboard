@@ -1,8 +1,8 @@
 {
   "Rinkove": {
     "name": "Rinkove",
-    "rating": 1073,
-    "matches": 5
+    "rating": 1090,
+    "matches": 6
   },
   "Kinpak": {
     "name": "Kinpak",
@@ -36,8 +36,8 @@
   },
   "Aijing": {
     "name": "Aijing",
-    "rating": 1025,
-    "matches": 2
+    "rating": 1031,
+    "matches": 4
   },
   "JerrymyBeans": {
     "name": "JerrymyBeans",
@@ -66,8 +66,8 @@
   },
   "Mio": {
     "name": "Mio",
-    "rating": 969,
-    "matches": 1
+    "rating": 1003,
+    "matches": 2
   },
   "Wyveel": {
     "name": "Wyveel",
@@ -111,8 +111,8 @@
   },
   "you win": {
     "name": "you win",
-    "rating": 950,
-    "matches": 14
+    "rating": 932,
+    "matches": 17
   },
   "lostmark": {
     "name": "lostmark",
@@ -131,8 +131,8 @@
   },
   "Ayhel": {
     "name": "Ayhel",
-    "rating": 1023,
-    "matches": 3
+    "rating": 1015,
+    "matches": 5
   },
   "Ria Gura": {
     "name": "Ria Gura",
@@ -146,13 +146,13 @@
   },
   "DivineRapier": {
     "name": "DivineRapier",
-    "rating": 904,
-    "matches": 4
+    "rating": 902,
+    "matches": 6
   },
   "Keyaruga": {
     "name": "Keyaruga",
-    "rating": 998,
-    "matches": 4
+    "rating": 963,
+    "matches": 5
   },
   "Third": {
     "name": "Third",
