@@ -153,5 +153,20 @@
     "name": "Keyaruga",
     "rating": 1000,
     "matches": 0
+  },
+  "Third": {
+    "name": "Third",
+    "rating": 1000,
+    "matches": 0
+  },
+  "Noctixz": {
+    "name": "Noctixz",
+    "rating": 1000,
+    "matches": 0
+  },
+  "Zero": {
+    "name": "Zero",
+    "rating": 1000,
+    "matches": 0
   }
 }
