@@ -1,13 +1,13 @@
 {
   "Rinkove": {
     "name": "Rinkove",
-    "rating": 1001,
-    "matches": 2
+    "rating": 1052,
+    "matches": 4
   },
   "Kinpak": {
     "name": "Kinpak",
-    "rating": 999,
-    "matches": 12
+    "rating": 968,
+    "matches": 13
   },
   "Plasma": {
     "name": "Plasma",
@@ -51,8 +51,8 @@
   },
   "Xypher": {
     "name": "Xypher",
-    "rating": 1000,
-    "matches": 2
+    "rating": 1030,
+    "matches": 3
   },
   "Kazuya": {
     "name": "Kazuya",
@@ -66,8 +66,8 @@
   },
   "Mio": {
     "name": "Mio",
-    "rating": 1000,
-    "matches": 0
+    "rating": 969,
+    "matches": 1
   },
   "Wyveel": {
     "name": "Wyveel",
@@ -96,8 +96,8 @@
   },
   "Enrico": {
     "name": "Enrico",
-    "rating": 1000,
-    "matches": 0
+    "rating": 1057,
+    "matches": 2
   },
   "Sirknight": {
     "name": "Sirknight",
@@ -146,13 +146,13 @@
   },
   "DivineRapier": {
     "name": "DivineRapier",
-    "rating": 970,
-    "matches": 1
+    "rating": 924,
+    "matches": 3
   },
   "Keyaruga": {
     "name": "Keyaruga",
-    "rating": 1033,
-    "matches": 3
+    "rating": 998,
+    "matches": 4
   },
   "Third": {
     "name": "Third",
