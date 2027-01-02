@@ -1,8 +1,8 @@
 {
   "Rinkove": {
     "name": "Rinkove",
-    "rating": 1052,
-    "matches": 4
+    "rating": 1073,
+    "matches": 5
   },
   "Kinpak": {
     "name": "Kinpak",
@@ -21,8 +21,8 @@
   },
   "Gear": {
     "name": "Gear",
-    "rating": 817,
-    "matches": 10
+    "rating": 805,
+    "matches": 11
   },
   "Decs": {
     "name": "Decs",
@@ -36,8 +36,8 @@
   },
   "Aijing": {
     "name": "Aijing",
-    "rating": 1014,
-    "matches": 1
+    "rating": 1025,
+    "matches": 2
   },
   "JerrymyBeans": {
     "name": "JerrymyBeans",
@@ -111,8 +111,8 @@
   },
   "you win": {
     "name": "you win",
-    "rating": 972,
-    "matches": 13
+    "rating": 950,
+    "matches": 14
   },
   "lostmark": {
     "name": "lostmark",

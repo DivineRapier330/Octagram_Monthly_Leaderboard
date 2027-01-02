@@ -30,29 +30,121 @@ def save_players(players):
 
 
 class SearchableCombobox(ttk.Combobox):
-    """Combobox that lets you type to filter matching player names live."""
+    """Combobox with a non-blocking floating listbox so typing is never interrupted."""
     def __init__(self, master, all_values, **kwargs):
         super().__init__(master, values=all_values, **kwargs)
         self.all_values = sorted(all_values, key=str.lower)
         self["values"] = self.all_values
+        self.popup = None
+        self.listbox = None
+
         self.bind("<KeyRelease>", self._on_keyrelease)
+        self.bind("<Down>", self._on_down)
+        self.bind("<Return>", self._on_return)
+        self.bind("<Escape>", lambda e: self._close_popup())
+        self.bind("<FocusOut>", self._on_focus_out)
 
     def _on_keyrelease(self, event):
         if event.keysym in (
             "Up", "Down", "Left", "Right", "Return", "Tab",
-            "Escape", "Shift_L", "Shift_R", "Control_L", "Control_R"
+            "Escape", "Shift_L", "Shift_R", "Control_L", "Control_R",
+            "Alt_L", "Alt_R", "Caps_Lock"
         ):
             return
 
         typed = self.get().strip().lower()
         if not typed:
             self["values"] = self.all_values
-        else:
-            filtered = [name for name in self.all_values if typed in name.lower()]
-            self["values"] = filtered
+            self._close_popup()
+            return
 
-        if self["values"]:
-            self.event_generate("<Down>")
+        filtered = [name for name in self.all_values if typed in name.lower()]
+        self["values"] = filtered
+
+        if filtered:
+            self._show_popup(filtered)
+        else:
+            self._close_popup()
+
+    def _show_popup(self, items):
+        if not self.popup or not self.popup.winfo_exists():
+            self.popup = tk.Toplevel(self)
+            self.popup.wm_overrideredirect(True)
+            self.popup.configure(bg="#2C3652")
+
+            self.listbox = tk.Listbox(
+                self.popup,
+                bg="#1E2538",
+                fg="#FFFFFF",
+                selectbackground="#F5C542",
+                selectforeground="#141824",
+                highlightthickness=1,
+                highlightbackground="#2C3652",
+                bd=0,
+                font=("Segoe UI", 9),
+                activestyle="none",
+                exportselection=False
+            )
+            self.listbox.pack(fill="both", expand=True)
+            self.listbox.bind("<ButtonRelease-1>", self._on_listbox_click)
+
+        self.listbox.delete(0, tk.END)
+        for item in items:
+            self.listbox.insert(tk.END, item)
+        self.listbox.selection_set(0)
+
+        self.update_idletasks()
+        x = self.winfo_rootx()
+        y = self.winfo_rooty() + self.winfo_height()
+        width = self.winfo_width()
+        row_count = min(len(items), 6)
+        height = row_count * 20 + 4
+
+        self.popup.geometry(f"{width}x{height}+{x}+{y}")
+        self.popup.lift()
+
+    def _close_popup(self):
+        if self.popup and self.popup.winfo_exists():
+            self.popup.destroy()
+        self.popup = None
+        self.listbox = None
+
+    def _on_down(self, event):
+        if self.popup and self.popup.winfo_exists() and self.listbox:
+            cur = self.listbox.curselection()
+            idx = (cur[0] + 1) % self.listbox.size() if cur else 0
+            self.listbox.selection_clear(0, tk.END)
+            self.listbox.selection_set(idx)
+            self.listbox.see(idx)
+            return "break"
+
+    def _on_return(self, event):
+        if self.popup and self.popup.winfo_exists() and self.listbox:
+            cur = self.listbox.curselection()
+            if cur:
+                self._select_value(self.listbox.get(cur[0]))
+                return "break"
+
+    def _on_listbox_click(self, event):
+        if self.listbox:
+            cur = self.listbox.curselection()
+            if cur:
+                self._select_value(self.listbox.get(cur[0]))
+
+    def _select_value(self, value):
+        self.delete(0, tk.END)
+        self.insert(0, value)
+        self.icursor(tk.END)
+        self._close_popup()
+        self.focus_set()
+
+    def _on_focus_out(self, event):
+        self.after(150, self._check_focus)
+
+    def _check_focus(self):
+        focused = self.focus_get()
+        if focused is not self and focused is not self.listbox:
+            self._close_popup()
 
 
 def show_receipt_window(name_a, name_b, old_a, old_b, player_a, player_b, change_a, change_b, wins_a, wins_b, no_show):
@@ -169,8 +261,7 @@ def show_leaderboard_window():
     players = load_players()
     sorted_players = sorted(
         players.values(),
-        key=lambda p: (p["rating"], p["matches"]),
-        reverse=True
+        key=lambda p: (-p.get("rating", 1000), -p.get("matches", 0), p.get("name", "").lower())
     )
 
     lb = tk.Toplevel()
