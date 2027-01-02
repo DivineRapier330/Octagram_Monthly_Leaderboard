@@ -28,10 +28,9 @@ def bo3(p1, p2, p1won, p2won, scale = 300, no_show = None, penalty = -50, compen
             p1change = math.floor(max_a * (0.0 - predict_a))
             p2change = max(1, math.floor(max_b * (1.0 - predict_b)))
 
-        p1["matches"] += 1
-        p2["matches"] += 1
-
     # update rating
+    p1["matches"] += 1
+    p2["matches"] += 1
     p1["rating"] += p1change
     p2["rating"] += p2change
 
