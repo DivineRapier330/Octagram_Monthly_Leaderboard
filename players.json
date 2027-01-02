@@ -51,8 +51,8 @@
   },
   "Xypher": {
     "name": "Xypher",
-    "rating": 1030,
-    "matches": 3
+    "rating": 1049,
+    "matches": 4
   },
   "Kazuya": {
     "name": "Kazuya",
@@ -61,8 +61,8 @@
   },
   "Kimosabe": {
     "name": "Kimosabe",
-    "rating": 1000,
-    "matches": 0
+    "rating": 1031,
+    "matches": 1
   },
   "Mio": {
     "name": "Mio",
@@ -111,8 +111,8 @@
   },
   "you win": {
     "name": "you win",
-    "rating": 1004,
-    "matches": 12
+    "rating": 972,
+    "matches": 13
   },
   "lostmark": {
     "name": "lostmark",
@@ -146,8 +146,8 @@
   },
   "DivineRapier": {
     "name": "DivineRapier",
-    "rating": 924,
-    "matches": 3
+    "rating": 904,
+    "matches": 4
   },
   "Keyaruga": {
     "name": "Keyaruga",
